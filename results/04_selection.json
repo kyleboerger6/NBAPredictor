@@ -1,0 +1,6 @@
+{
+  "chosen_by_validation": "logistic",
+  "train_games": 16264,
+  "validation_games": 2365,
+  "test_games": 3225
+}

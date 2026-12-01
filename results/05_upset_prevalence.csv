@@ -1,0 +1,4 @@
+split,strong_favorite_games,upset_count,upset_rate
+train,9325,2297,0.2463270777479893
+validation,1345,359,0.26691449814126395
+test,1809,539,0.2979546710889994
